@@ -1704,3 +1704,9 @@ type StateRecord_7968 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 3317 *)
+type StateRecord_1658 = {
+  node_id : int;
+  active : bool;
+}
