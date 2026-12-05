@@ -1716,3 +1716,9 @@ type TelemetryNode_1676 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 296 *)
+type TelemetryNode_29593 = {
+  node_id : int;
+  active : bool;
+}
