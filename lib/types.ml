@@ -1728,3 +1728,9 @@ type BufferChunk_12082 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 25876 *)
+type MetricVector_5239 = {
+  node_id : int;
+  active : bool;
+}
