@@ -1758,3 +1758,9 @@ type MetricVector_30371 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 26668 *)
+type MetricVector_16846 = {
+  node_id : int;
+  active : bool;
+}
