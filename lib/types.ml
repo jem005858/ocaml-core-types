@@ -1806,3 +1806,9 @@ type BufferChunk_28491 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 21449 *)
+type TelemetryNode_1478 = {
+  node_id : int;
+  active : bool;
+}
