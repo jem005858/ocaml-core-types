@@ -1818,3 +1818,9 @@ type SessionContext_12736 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 30644 *)
+type TelemetryNode_31876 = {
+  node_id : int;
+  active : bool;
+}
