@@ -1824,3 +1824,9 @@ type TelemetryNode_31876 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 10440 *)
+type MetricVector_29311 = {
+  node_id : int;
+  active : bool;
+}
