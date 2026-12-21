@@ -1848,3 +1848,9 @@ type SessionContext_9041 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 2552 *)
+type SessionContext_1186 = {
+  node_id : int;
+  active : bool;
+}
