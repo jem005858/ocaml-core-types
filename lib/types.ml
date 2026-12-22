@@ -1866,3 +1866,9 @@ type StateRecord_24616 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 30135 *)
+type TelemetryNode_8475 = {
+  node_id : int;
+  active : bool;
+}
