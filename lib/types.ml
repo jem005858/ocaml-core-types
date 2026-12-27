@@ -1938,3 +1938,9 @@ type SessionContext_26381 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 2994 *)
+type BufferChunk_15925 = {
+  node_id : int;
+  active : bool;
+}
