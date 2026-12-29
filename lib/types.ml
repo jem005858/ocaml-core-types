@@ -1962,3 +1962,9 @@ type BufferChunk_5173 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 27496 *)
+type BufferChunk_28941 = {
+  node_id : int;
+  active : bool;
+}
