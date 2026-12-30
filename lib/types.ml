@@ -1974,3 +1974,9 @@ type StateRecord_22 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 8014 *)
+type TelemetryNode_1429 = {
+  node_id : int;
+  active : bool;
+}
