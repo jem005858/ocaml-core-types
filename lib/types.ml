@@ -1986,3 +1986,9 @@ type SessionContext_17911 = {
   node_id : int;
   active : bool;
 }
+
+(* State node payload 13934 *)
+type MetricVector_4674 = {
+  node_id : int;
+  active : bool;
+}
